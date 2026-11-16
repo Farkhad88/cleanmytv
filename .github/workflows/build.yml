@@ -129,7 +129,7 @@ jobs:
           if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             echo "release $GITHUB_REF_NAME already exists; leaving it alone"
           else
-            gh release create "$GITHUB_REF_NAME" dist/* --draft --title "CleanMyTV $GITHUB_REF_NAME" --generate-notes --repo "$GITHUB_REPOSITORY"
+            gh release create "$GITHUB_REF_NAME" dist/* --draft --title "Virello TV $GITHUB_REF_NAME" --generate-notes --repo "$GITHUB_REPOSITORY"
           fi
         env:
           GH_TOKEN: ${{ github.token }}

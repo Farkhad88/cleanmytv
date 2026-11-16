@@ -1,7 +1,8 @@
-# CleanMyTV
+# Virello TV
 
-A free Mac, Windows and Linux app that cleans up your Android TV over Wi-Fi. It switches off the preinstalled
-bloat and puts in CleanMyTV Home, an ad-free home screen you set up from your computer. You don't need
+A free Mac, Windows and Linux app that cleans up your Android TV over Wi-Fi. Virello TV switches off preinstalled
+bloat and installs Virello Home, an ad-free home screen you set up from your computer. The project keeps the
+CleanMyTV package identifiers so existing installations and TV settings continue to work. You don't need
 Python, Java, Android Studio or `adb`.
 
 The per-TV cleanup lists come from [cleanyourtv](https://github.com/Gathin23/cleanyourtv) by
@@ -12,7 +13,16 @@ rollback and troubleshooting, and the **[known-devices table](docs/KNOWN-DEVICES
 bundled lists cover per model. This README is the technical overview.
 
 Questions, help and home-screen setups: join the **[CleanMyTV Discord](https://discord.gg/6hZeQkDYf9)**.
-Bugs and feature requests go to [GitHub issues](https://github.com/wingedpanther/cleanmytv/issues).
+Bugs and feature requests go to [GitHub issues](https://github.com/Farkhad88/cleanmytv/issues).
+
+### New in 0.11.1
+
+- **Virello TV** is the product name shown in the desktop app; the established CleanMyTV identifiers remain in place so existing installations, TV settings and signed launcher updates continue to work.
+- **Ten home-screen starting points** are available under Home screen → Layout: Horizon, Cinema, Focus Rail, Minimal, Watch Next, Music Flow, Family Hub, Night Mode, Gallery and Arcade. They change presentation settings only; installed apps, wallpaper, folders, app lock and remote-button mappings are left alone.
+- **Virello Home 1.11.1** is built as a GitHub release asset; publish the draft release to make it available to the launcher's update checker.
+- **Fork-aware updates:** the desktop companion and Home now check this repository's releases, not the original project's release feed.
+
+The presets use original combinations of CleanMyTV settings. [LTvLauncher](https://github.com/leanbitlab-org/LtvLauncher) and [Plume Launcher](https://github.com/aradhyas8/Plume_Launcher) were reviewed for high-level Android TV UX ideas only; no code or image assets were copied.
 
 ### New in 0.11.0
 
@@ -172,7 +182,7 @@ https://github.com/user-attachments/assets/4e3eb18a-d196-4a51-8d0e-93ce98e11913
 
 ## Download and install
 
-Get the latest version from [Releases](https://github.com/wingedpanther/cleanmytv/releases):
+Get the latest version from [Releases](https://github.com/Farkhad88/cleanmytv/releases):
 
 | Computer | File |
 |---|---|
@@ -426,7 +436,7 @@ The tag has to match the version in `package.json`, or the release step stops.
 
 - **Chat and how-to questions:** the [CleanMyTV Discord](https://discord.gg/6hZeQkDYf9). Share your
   home screen in `#show-your-setup`.
-- **Bugs and feature requests:** [open a GitHub issue](https://github.com/wingedpanther/cleanmytv/issues/new)
+- **Bugs and feature requests:** [open a GitHub issue](https://github.com/Farkhad88/cleanmytv/issues/new)
   with your TV model, Android version and what happened. Issues are where fixes get tracked, so please
   don't report bugs only in Discord.
 

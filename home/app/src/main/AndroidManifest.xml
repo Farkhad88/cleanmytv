@@ -55,7 +55,7 @@
     </queries>
 
     <application
-        android:label="CleanMyTV Home"
+        android:label="Virello Home"
         android:banner="@drawable/banner"
         android:icon="@drawable/banner"
         android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen"

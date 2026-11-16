@@ -26,7 +26,7 @@ data class HomeRelease(val version: String, val tag: String, val apk: String, va
  * installer, which asks the owner to confirm. It's signed with the same key, so every setting stays.
  */
 object Updates {
-    private const val LATEST = "https://api.github.com/repos/wingedpanther/cleanmytv/releases/latest"
+    private const val LATEST = "https://api.github.com/repos/Farkhad88/cleanmytv/releases/latest"
     private val ASSET = Regex("^CleanMyTV-Home-(\\d+\\.\\d+\\.\\d+)\\.apk$")
     // GitHub's API and the hosts its release downloads redirect to; nothing else is followed.
     private val HOSTS = setOf("api.github.com", "github.com", "objects.githubusercontent.com", "release-assets.githubusercontent.com")
@@ -149,7 +149,7 @@ object Updates {
                 c.instanceFollowRedirects = false
                 c.connectTimeout = 15_000
                 c.readTimeout = 60_000
-                c.setRequestProperty("User-Agent", "CleanMyTV-Home github.com/wingedpanther/cleanmytv")
+                c.setRequestProperty("User-Agent", "Virello-Home github.com/Farkhad88/cleanmytv")
                 c.setRequestProperty("Accept", "application/vnd.github+json, application/octet-stream")
                 val code = c.responseCode
                 if (code in 300..399) { u = URL(u, c.getHeaderField("Location")); return@repeat }

@@ -61,7 +61,7 @@ object Weather {
         val conn = URL(url).openConnection() as HttpURLConnection
         conn.connectTimeout = 10_000
         conn.readTimeout = 10_000
-        conn.setRequestProperty("User-Agent", "CleanMyTV-Home github.com/wingedpanther/cleanmytv")
+        conn.setRequestProperty("User-Agent", "Virello-Home github.com/Farkhad88/cleanmytv")
         try {
             if (conn.responseCode != 200) return null
             // MET Norway's forecast runs about 10 days ahead; 512 KB covers it.

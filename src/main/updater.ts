@@ -14,7 +14,7 @@ import { log, progress } from './log'
 import type { ApplyResult } from '@shared/api'
 
 const TASK = 'update'
-const RELEASE = 'https://github.com/wingedpanther/cleanmytv/releases/download/'
+const RELEASE = 'https://github.com/Farkhad88/cleanmytv/releases/download/'
 // GitHub sends release downloads on to its asset hosts; nothing else is followed.
 const HOSTS = new Set(['github.com', 'objects.githubusercontent.com', 'release-assets.githubusercontent.com'])
 const VERSION = /^\d+\.\d+\.\d+$/

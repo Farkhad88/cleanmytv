@@ -9,6 +9,7 @@ import { fetchBingDaily } from '../lib/backgrounds'
 import { findPlaces, type Place } from '../lib/places'
 import { drawWallpaper, paintWallpaper } from '../lib/themes'
 import { BUILT_IN_THEMES, THEME_EXT, THEME_PICTURES, parseTheme, withPicture, type BuiltInTheme, type ThemeArt, type ThemePaint } from '@shared/themes'
+import { HOME_PRESETS } from '@shared/home-presets'
 
 type Tab = 'overview' | 'apps' | 'layout' | 'look' | 'widgets' | 'music' | 'buttons' | 'lock'
 
@@ -755,6 +756,20 @@ function LayoutTab({ apps, cfg, set }: { apps: TvApp[]; cfg: HomeConfig; set: Se
             <Slider label="Space above the apps" hint="Open wallpaper between the top bar and the first row." value={cfg.top_space} min={0} max={40} unit="%" onChange={(v) => set({ top_space: v }, 250)} />
           </div>
         )}
+      </div>
+
+      <div className="card">
+        <h2>Home screen presets</h2>
+        <p className="muted small">Ten starting points. Choose one to preview and apply it right away. Your apps, wallpaper, folders, app lock and remote buttons stay unchanged.</p>
+        <div className="layout-pick preset-pick">
+          {HOME_PRESETS.map((preset) => (
+            <button key={preset.id} className="preset-choice" onClick={() => set(preset.settings)} aria-label={`Use ${preset.name} home screen preset`}>
+              <span className="preset-swatch" style={{ backgroundColor: preset.accent }} aria-hidden />
+              <b>{preset.name}</b>
+              <span className="muted small">{preset.description}</span>
+            </button>
+          ))}
+        </div>
       </div>
 
       <div className="grid-2">

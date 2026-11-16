@@ -65,7 +65,7 @@ object Wallpapers {
         try {
             conn.connectTimeout = 10_000
             conn.readTimeout = 20_000
-            conn.setRequestProperty("User-Agent", "CleanMyTV-Home github.com/wingedpanther/cleanmytv")
+            conn.setRequestProperty("User-Agent", "Virello-Home github.com/Farkhad88/cleanmytv")
             require(conn.responseCode == 200) { "Bing answered ${conn.responseCode}" }
             // Only Bing itself: a redirect to another host would put someone else's file on the TV.
             require(conn.url.host == URL(BING).host) { "Bing sent the picture somewhere else" }

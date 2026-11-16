@@ -527,6 +527,9 @@ table.pkgs tr.dim td { opacity: 0.6; }
 .layout-pick .mini { aspect-ratio: 16 / 9; border-radius: 6px; background: #1C2A1F; position: relative; overflow: hidden; }
 .layout-pick .mini i { position: absolute; border-radius: 2px; background: #4CAF50; opacity: 0.85; }
 .layout-pick .mini i.dim { background: #D7CFC4; opacity: 0.45; }
+.preset-pick { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.layout-pick .preset-choice { min-height: 112px; align-content: start; }
+.preset-swatch { display: block; width: 24px; height: 5px; border-radius: 999px; box-shadow: 0 0 12px color-mix(in srgb, currentColor 30%, transparent); }
 .order-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .order-list li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
 .order-list li.off { opacity: 0.55; }
